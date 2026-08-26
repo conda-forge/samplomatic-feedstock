@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.20.0"
+  version: "0.21.0"
 
 package:
   name: samplomatic
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/samplomatic/samplomatic-${{ version }}.tar.gz
-  sha256: 5e5858d6c329c45e7e851fc57e586bcb44b85f46fb02e3c6a636e7f420cefa26
+  sha256: 9f903870ff269456f4f28d93154ad65f8a5a2398102f1beee8a3f20d7c03502e
 
 build:
   number: 0
